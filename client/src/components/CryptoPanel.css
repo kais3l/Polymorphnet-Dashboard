@@ -1,0 +1,9 @@
+.hassh-box { background: #050a10; border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; font-family: var(--font-mono); font-size: 11px; color: var(--amber); word-break: break-all; line-height: 1.5; margin-bottom: 4px; }
+.kex-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 4px; }
+.kex-item { padding: 8px 10px; border-radius: 6px; background: rgba(0,0,0,0.3); border: 1px solid var(--border); transition: border-color .2s; }
+.kex-item:hover { border-color: var(--border2); }
+.kex-label { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 3px; }
+.kex-val { font-family: var(--font-mono); font-size: 10px; color: var(--teal); }
+.mac-info { margin-top: 12px; display: flex; gap: 6px; align-items: flex-start; }
+.mac-label { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); flex-shrink: 0; }
+.mac-val { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); line-height: 1.5; }

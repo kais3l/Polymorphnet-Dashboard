@@ -1,0 +1,16 @@
+.ts-body { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.ring-wrap { display: flex; justify-content: center; }
+.ring-container { position: relative; width: 120px; height: 120px; }
+.ring-bg { fill: none; stroke: rgba(255,59,92,0.12); stroke-width: 8; }
+.ring-fill { fill: none; stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 1.5s ease; }
+.ring-value { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: center; }
+.ring-num { font-family: var(--font-mono); font-size: 28px; font-weight: 700; line-height: 1; }
+.ring-label { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); }
+.ind-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; }
+.ind-item { padding: 8px 10px; border-radius: 6px; border: 1px solid; text-align: center; }
+.ind-label { font-size: 9px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 3px; }
+.ind-val { font-family: var(--font-mono); font-size: 12px; font-weight: 600; }
+.ind-red { background: var(--red-dim); border-color: rgba(255,59,92,.2); } .ind-red .ind-val { color: var(--red); }
+.ind-amber { background: var(--amber-dim); border-color: rgba(245,166,35,.2); } .ind-amber .ind-val { color: var(--amber); }
+.ind-teal { background: var(--teal-dim); border-color: rgba(0,200,180,.2); } .ind-teal .ind-val { color: var(--teal); }
+.ind-blue { background: var(--blue-dim); border-color: rgba(61,155,255,.2); } .ind-blue .ind-val { color: var(--blue); }

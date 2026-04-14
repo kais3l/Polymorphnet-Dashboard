@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: linear-gradient(90deg, rgba(0,200,180,0.05) 0%, transparent 100%);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.logo-group { display: flex; align-items: center; gap: 14px; }
+.logo-hex { width: 42px; height: 42px; position: relative; display: flex; align-items: center; justify-content: center; }
+.logo-hex svg { position: absolute; }
+.hex-letter { font-family: var(--font-mono); font-size: 11px; color: var(--teal); position: relative; z-index: 1; letter-spacing: 1px; }
+.logo-title { font-size: 20px; font-weight: 700; letter-spacing: 3px; color: var(--teal); text-transform: uppercase; line-height: 1; }
+.logo-sub { font-size: 11px; letter-spacing: 4px; color: var(--text-muted); text-transform: uppercase; }
+
+.nav { display: flex; gap: 4px; }
+.nav-link { padding: 6px 16px; border-radius: 6px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); text-decoration: none; transition: color .2s, background .2s; }
+.nav-link:hover { color: var(--teal); background: var(--teal-dim); }
+.nav-link.active { color: var(--teal); background: var(--teal-dim); border: 1px solid rgba(0,200,180,.25); }
+
+.header-right { display: flex; align-items: center; gap: 10px; }
+.live-group { display: flex; align-items: center; gap: 8px; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); animation: pulse-dot 1.4s ease-in-out infinite; }
+@keyframes pulse-dot { 0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,59,92,.4)} 50%{opacity:.6;box-shadow:0 0 0 6px rgba(255,59,92,0)} }
+.live-time { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); }
+
+.status-pill { padding: 4px 12px; border-radius: 20px; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; border: 1px solid; }
+.status-active { border-color: var(--teal); color: var(--teal); background: var(--teal-dim); }
+.status-alert { border-color: var(--red); color: var(--red); background: var(--red-dim); animation: blink .8s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.5} }

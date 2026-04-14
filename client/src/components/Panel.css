@@ -1,0 +1,52 @@
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  animation: fade-in-up .6s ease both;
+}
+.panel-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(0,200,180,0.03);
+}
+.panel-title {
+  font-size: 12px; font-weight: 600; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--teal);
+}
+.panel-badge {
+  font-family: var(--font-mono); font-size: 10px; padding: 2px 8px;
+  border-radius: 12px; background: var(--teal-dim); color: var(--teal);
+  border: 1px solid rgba(0,200,180,.3);
+}
+.panel-body { padding: 14px 16px; }
+
+.section-title {
+  font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--text-muted); margin-bottom: 8px; font-weight: 600;
+}
+
+/* Bar chart */
+.bar-chart { display: flex; flex-direction: column; gap: 8px; }
+.bar-row { display: flex; align-items: center; gap: 10px; }
+.bar-label { font-size: 11px; color: var(--text-muted); width: 90px; flex-shrink: 0; font-family: var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-track { flex: 1; height: 6px; background: rgba(255,255,255,0.05); border-radius: 3px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; transform-origin: left; animation: bar-grow .8s ease both; }
+@keyframes bar-grow { from { transform: scaleX(0); } }
+.bar-teal { background: linear-gradient(90deg, var(--teal), rgba(0,200,180,.5)); }
+.bar-red { background: linear-gradient(90deg, var(--red), rgba(255,59,92,.5)); }
+.bar-amber { background: linear-gradient(90deg, var(--amber), rgba(245,166,35,.5)); }
+.bar-blue { background: linear-gradient(90deg, var(--blue), rgba(61,155,255,.5)); }
+.bar-green { background: linear-gradient(90deg, var(--green), rgba(57,217,138,.5)); }
+.bar-val { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); width: 28px; text-align: right; flex-shrink: 0; }
+
+@keyframes fade-in-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+.empty-state {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 28px 16px; text-align: center; gap: 6px;
+}
+.empty-icon { font-size: 28px; opacity: .4; margin-bottom: 4px; }
+.empty-text { font-size: 13px; font-weight: 600; color: var(--text-muted); letter-spacing: 1px; }
+.empty-sub { font-family: var(--font-mono); font-size: 10px; color: rgba(200,224,240,0.3); }
